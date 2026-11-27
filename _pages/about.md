@@ -144,14 +144,13 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <span class='anchor' id='publications'></span>
 # Publications
 
+<p class="rf-pub-note">* Corresponding author</p>
+
 
 <h3>2026</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;">
   <tbody>
     <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/LMMP.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2602.18811">
      <papertitle>Learning Multi-Modal Prototypes for Cross-Domain Few-Shot Object Detection</papertitle>
@@ -167,9 +166,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/plantmicro.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2606.22497v1">
      <papertitle>Benchmarking Vision-Language Models for Microscopic Plant Image Understanding</papertitle>
@@ -185,15 +181,12 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/clse.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2606.24165">
      <papertitle>Spectral Evolution-Guided Token Pruning in Multimodal Large Language Models</papertitle>
      </a>
      <br>
-     Bin Chen, Yuxiang Cai, Yadan Luo, Yi Zhang, Jianwei Yin, <strong>Zhi Chen</strong>
+     Bin Chen, Yuxiang Cai, Yadan Luo, Yi Zhang, Jianwei Yin, <strong>Zhi Chen*</strong>
      <br>
      <em>European Conference on Computer Vision (ECCV) 2026 (Core A*)</em><br>
      <div><abbr style="background-color:#58D68D"><strong>VLM</strong></abbr></div>
@@ -203,15 +196,12 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/priortr.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2606.24156">
      <papertitle>Accelerating Multimodal Large Language Models with Prior-Corrected Token Reduction</papertitle>
      </a>
      <br>
-     Zengjie Chen, Yuxiang Cai, Jingcai Guo, Taotao Cai, Jianwei Yin, <strong>Zhi Chen</strong>
+     Zengjie Chen, Yuxiang Cai, Jingcai Guo, Taotao Cai, Jianwei Yin, <strong>Zhi Chen*</strong>
      <br>
      <em>European Conference on Computer Vision (ECCV) 2026 (Core A*)</em><br>
      <div><abbr style="background-color:#58D68D"><strong>VLM</strong></abbr></div>
@@ -221,9 +211,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/daer.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2607.18716">
      <papertitle>Continual Video-MLLM Adaptation over Evolving Domains</papertitle>
@@ -239,9 +226,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/aaai2026.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37841/41803">
      <papertitle>TR-DQ: Time-Rotation Diffusion Quantization</papertitle>
@@ -257,9 +241,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/specweanet.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://doi.org/10.1016/j.aiia.2026.06.007">
      <papertitle>Synthesizing crop modelling and deep learning for remote estimation of wheat biomass dynamics from multispectral and weather observations</papertitle>
@@ -275,9 +256,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="images/stomataseg.png" width="180" height="100" alt="Paper figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2602.00703">
      <papertitle>StomataSeg: Semi-Supervised Instance Segmentation for Sorghum Stomatal Components</papertitle>
@@ -293,9 +271,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
     <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/distzsl.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://ieeexplore.ieee.org/abstract/document/11441981/">
      <papertitle>Distributed Zero-Shot Learning for Visual Recognition</papertitle>
@@ -311,9 +286,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
      </tr>
     <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/survey2.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2408.04879">
      <papertitle>On the Element-Wise Representation and Reasoning in Zero-Shot Image Recognition: A Systematic Survey</papertitle>
@@ -335,9 +307,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;">
   <tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/plantseg.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://www.nature.com/articles/s41597-025-06513-4">
     <papertitle>PlantSeg: A Large-Scale In-the-wild Dataset for Plant Disease Segmentation</papertitle>
@@ -353,9 +322,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/capel.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://www.sciencedirect.com/science/article/pii/S0031320325012592">
     <papertitle>Cluster-Aware Prompt Ensemble Learning for Few-Shot Vision-Language Model Adaptation</papertitle>
@@ -371,9 +337,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
         <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/fastedit.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://www.sciencedirect.com/science/article/pii/S0031320325012464">
     <papertitle>FastEdit: Fast Text-Guided Single-Image Editing via Semantic-Aware Diffusion Fine-Tuning</papertitle>
@@ -389,9 +352,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/gwfss_sample.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://www.sciencedirect.com/science/article/pii/S2643651525000901">
      <papertitle>The Global Wheat Full Semantic Organ Segmentation (GWFSS) Dataset</papertitle>
@@ -408,9 +368,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/video_benchmark.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2507.02316">
      <papertitle>Are Synthetic Videos Useful? A Benchmark for Retrieval-Centric Evaluation of Synthetic Videos</papertitle>
@@ -426,9 +383,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
          <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/pataug.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3755740">
      <papertitle>PatAug: Augmentation of Augmentation for Test-Time Adaptation</papertitle>
@@ -444,9 +398,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/image.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_SVIP_Semantically_Contextualized_Visual_Patches_for_Zero-Shot_Learning_ICCV_2025_paper.pdf">
      <papertitle>SVIP: Semantically Contextualized Visual Patches for Zero-Shot Learning</papertitle>
@@ -462,9 +413,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/stablefusion.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2503.10111">
      <papertitle>Continual Text-to-Video Retrieval with Frame Fusion and Task-Aware Routing </papertitle>
@@ -480,9 +428,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/continual1.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2501.15454">
      <papertitle>On the Discrimination and Consistency for Exemplar-Free Class Incremental Learning</papertitle>
@@ -498,9 +443,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
      <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="https://uqzhichen.github.io/images/aaai25.png" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://ojs.aaai.org/index.php/AAAI/article/view/34380/36535">
      <papertitle>Dynamic Target Distribution Estimation for Source-free Open-Set Domain Adaptation</papertitle>
@@ -516,9 +458,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </td>
      </tr>
       <tr>
-     <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-     <img src="" width="180" height="100" alt="Paper 1 figure"/>
-     </td>
      <td style="width:75%;vertical-align: middle;">
      <a href="">
      <papertitle>Physics-Informed Machine Learning Offers Multi-Scale Remote Estimation of Wheat Biomass Dynamics</papertitle>
@@ -539,9 +478,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <!-- <table  border="0" style="border: none; border-collapse: collapse; width: 100%; text-align: left;"> -->
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/dipex.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2406.14924">
     <papertitle>DiPEx: Dispersing Prompt Expansion for Class-Agnostic Object Detection</papertitle>
@@ -556,9 +492,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/mvpdr.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://dl.acm.org/doi/10.1145/3664647.3680599">
     <papertitle>Benchmarking In-the-wild Multimodal Disease Recognition and A Versatile Baseline</papertitle>
@@ -574,9 +507,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/cfprnet.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2409.08443">
     <papertitle>CF-PRNet: Coarse-to-Fine Prototype Refining Network for Point Cloud Completion and Reconstruction</papertitle>
@@ -592,9 +522,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/tap.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2411.06702">
     <papertitle>Track Any Peppers: Weakly Supervised Sweet Pepper Tracking Using VLMs</papertitle>
@@ -610,9 +537,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/snap.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2408.14723">
     <papertitle>Snap and Diagnose: An Advanced Multimodal Retrieval System for Identifying Plant Diseases in the Wild</papertitle>
@@ -628,9 +552,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/pakdd.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://openreview.net/pdf?id=nbN8Ilbg8c">
     <papertitle>Towards Cost-Efficient Federated Multi-Agent Reinforcement Learning with Learnable Aggregation</papertitle>
@@ -646,9 +567,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/diabetes2024.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://www.sciencedirect.com/science/article/pii/S1871402123002321">
     <papertitle>Secondary analysis of newly diagnosed type 2 diabetes subgroups and treatment responses in the MARCH cohort</papertitle>
@@ -667,9 +585,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <h3>2023</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/haszsl.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2308.00313.pdf">
     <papertitle>Zero-Shot Learning by Harnessing Adversarial Samples</papertitle>
@@ -685,9 +600,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/fedzsl.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2209.01994">
     <papertitle>Federated Zero-Shot Learning for Visual Recognition</papertitle>
@@ -703,9 +615,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/calsfda.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2308.00313.pdf">
     <papertitle>Cal-SFDA: Source-Free Domain-adaptive Semantic Segmentation with Differentiable Expected Calibration Error</papertitle>
@@ -721,9 +630,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/taxi.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://link.springer.com/chapter/10.1007/978-3-031-47843-7_4">
     <papertitle>Optimizing Taxi Route Planning Based on Taxi Trajectory Data Analysis</papertitle>
@@ -742,9 +648,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <h3>2022</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/gsmflow.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/abs/2207.01798">
     <papertitle>GSMFlow: Generation Shifts Mitigating Flow for Generalized Zero-Shot Learning</papertitle>
@@ -760,9 +663,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/distinguish.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Su_Distinguishing_Unseen_From_Seen_for_Generalized_Zero-Shot_Learning_CVPR_2022_paper.pdf">
     <papertitle>Distinguishing Unseen from Seen for Generalized Zero-shot Learning</papertitle>
@@ -778,9 +678,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/pixel1.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://dl.acm.org/doi/abs/10.1145/3503161.3548079">
     <papertitle>Pixel Exclusion: Uncertainty-aware Boundary Discovery for Active Cross-Domain Semantic Segmentation</papertitle>
@@ -796,9 +693,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/diabetes2022.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://www.sciencedirect.com/science/article/pii/S1871402123002321">
     <papertitle>Application of novel subgroups of Chinese inpatients with diabetes based on machine learning paradigm</papertitle>
@@ -814,9 +708,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/flu.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://link.springer.com/chapter/10.1007/978-3-031-15512-3_12">
     <papertitle>FluMA: An Intelligent Platform for Influenza Monitoring and Analysis</papertitle>
@@ -835,9 +726,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <h3>2021</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/sdgzsl.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Chen_Semantics_Disentangling_for_Generalized_Zero-Shot_Learning_ICCV_2021_paper.pdf">
     <papertitle>Semantics Disentangling for Generalized Zero-Shot Learning</papertitle>
@@ -852,9 +740,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/mitigating.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/abs/2107.03163">
     <papertitle>Mitigating Generation Shifts for Generalized Zero-Shot Learning</papertitle>
@@ -869,9 +754,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/entropyzsl.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2101.03292.pdf">
     <papertitle>Entropy-Based Uncertainty Calibration for Generalized Zero-Shot Learning</papertitle>
@@ -886,9 +768,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/dasssd.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://dl.acm.org/doi/10.1145/3474085.3475482">
     <papertitle>Domain Adaptive Semantic Segmentation without Source Data</papertitle>
@@ -904,9 +783,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/hash1.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://dl.acm.org/doi/10.1145/3474085.3475346">
     <papertitle>Local Graph Convolutional Networks for Cross-Modal Hashing</papertitle>
@@ -922,9 +798,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/casualrec.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/abs/2107.02390">
     <papertitle>CausalRec: Causal Inference for Visual Debiasing in Visually-Aware Recommendation</papertitle>
@@ -940,9 +813,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/diabetes2021.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/dmrr.3427">
     <papertitle>Application of new international classification of adult-onset diabetes in Chinese inpatients with diabetes mellitus</papertitle>
@@ -961,9 +831,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <h3>2020</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/canzsl.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/1909.09822">
     <papertitle>CANZSL: Cycle-Consistent Adversarial Networks for Zero-Shot Learning from Natural Language</papertitle>
@@ -978,9 +845,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     </td>
     </tr>
     <tr>
-    <td style="width: 25%; vertical-align: middle;padding-bottom: 20px;">
-    <img src="https://uqzhichen.github.io/images/mpgan.png" width="180" height="100" alt="Paper 1 figure"/>
-    </td>
     <td style="width:75%;vertical-align: middle;">
     <a href="https://arxiv.org/pdf/2007.13314.pdf">
     <papertitle>Rethinking Generative Zero-Shot Learning: An Ensemble Learning Perspective for Recognising Visual Patches</papertitle>
