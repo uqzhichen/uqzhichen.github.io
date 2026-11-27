@@ -459,15 +459,15 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      </tr>
       <tr>
      <td style="width:75%;vertical-align: middle;">
-     <a href="">
+     <a href="https://2025.ieeeigarss.org/view_paper.php?PaperNum=2712&amp;SessionID=1527">
      <papertitle>Physics-Informed Machine Learning Offers Multi-Scale Remote Estimation of Wheat Biomass Dynamics</papertitle>
      </a>
      <br>
-     Qiaomin Chen&dagger;, <strong>Zhi Chen&dagger;</strong>, et al.
+     Qiaomin Chen&dagger;, <strong>Zhi Chen&dagger;</strong>, Pengcheng Hu, Bangyou Zheng, Daniel T.L. Smith, Javier Fernandez, Ismail I. Garba, Scott C. Chapman
      <br>
      <em>IEEE International Geoscience and Remote Sensing Symposium 2025 (IGARSS)</em><br>
      <div><abbr style="background-color:#16a34a"><strong>AI for Agriculture</strong></abbr></div>
-     <a href="">paper (coming soon)</a>
+     <a href="https://2025.ieeeigarss.org/view_paper.php?PaperNum=2712&amp;SessionID=1527">abstract</a>
      &nbsp;<button class="bibtex-btn" onclick="copyBibtex(this)">BibTeX</button>
      <p></p>
      </td>
