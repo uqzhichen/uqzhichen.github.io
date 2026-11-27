@@ -144,7 +144,7 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <span class='anchor' id='publications'></span>
 # Publications
 
-<p class="rf-pub-note">* Corresponding author</p>
+<p class="rf-pub-note">* Corresponding author &nbsp;&nbsp; &dagger; Equal contribution (co-first author)</p>
 
 
 <h3>2026</h3> 
@@ -246,7 +246,7 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      <papertitle>Synthesizing crop modelling and deep learning for remote estimation of wheat biomass dynamics from multispectral and weather observations</papertitle>
      </a>
      <br>
-     Qiaomin Chen*, <strong>Zhi Chen*</strong>, Pengcheng Hu, Bangyou Zheng, Daniel T.L. Smith, Javier Fernandez, Ismail I. Garba, Scott C. Chapman
+     Qiaomin Chen&dagger;, <strong>Zhi Chen&dagger;</strong>, Pengcheng Hu, Bangyou Zheng, Daniel T.L. Smith, Javier Fernandez, Ismail I. Garba, Scott C. Chapman
      <br>
      <em>Artificial Intelligence in Agriculture (2026, IF: 16.1)</em><br>
      <div><abbr style="background-color:#16a34a"><strong>AI for Agriculture</strong></abbr></div>
@@ -463,7 +463,7 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
      <papertitle>Physics-Informed Machine Learning Offers Multi-Scale Remote Estimation of Wheat Biomass Dynamics</papertitle>
      </a>
      <br>
-     Qiaomin Chen*, <strong>Zhi Chen</strong>*, et al. (Co-First Author)
+     Qiaomin Chen&dagger;, <strong>Zhi Chen&dagger;</strong>, et al.
      <br>
      <em>IEEE International Geoscience and Remote Sensing Symposium 2025 (IGARSS)</em><br>
      <div><abbr style="background-color:#16a34a"><strong>AI for Agriculture</strong></abbr></div>
@@ -698,9 +698,9 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
     <papertitle>Application of novel subgroups of Chinese inpatients with diabetes based on machine learning paradigm</papertitle>
     </a>
     <br>
-    Weihao Wang, <strong>Zhi Chen</strong>,  Sen Wang, Fei Chen, Mingqun Deng, Qi Pan, Lixin Guo 
+    Weihao Wang&dagger;, <strong>Zhi Chen&dagger;</strong>, Sen Wang, Fei Chen, Mingqun Deng, Qi Pan, Lixin Guo 
     <br>
-    <em>Diabetes & Metabolic Syndrome: Clinical Research & Reviews. 2022. (JCR Q1) (IF:10.0) (Co-first Author)</em><br>
+    <em>Diabetes & Metabolic Syndrome: Clinical Research & Reviews. 2022. (JCR Q1) (IF:10.0)</em><br>
     <div><abbr style="background-color:#0891b2"><strong>AI for Healthcare</strong></abbr></div>
     <a href="https://www.sciencedirect.com/science/article/abs/pii/S1871402122001709">paper</a>
     &nbsp;<button class="bibtex-btn" onclick="copyBibtex(this)">BibTeX</button>
