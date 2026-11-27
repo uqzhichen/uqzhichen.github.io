@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Refresh 2026-11: academic typography layer
+   Loaded after main.css. Prose in a readable sans, headings in a serif,
+   monospace kept only for small metadata (dates, tags, badges).
+   ========================================================================== */
+:root {
+    --rf-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --rf-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+    --rf-mono: "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    --rf-ink: #1b1f1c;
+    --rf-muted: #5f6762;
+    --rf-line: #e2e0d8;
+    --rf-accent: #147d63;
+    --rf-panel: #fbfaf6;
+}
+
+/* Calm background: drop the graph-paper grid */
+body {
+    background: #f7f6f2 !important;
+    font-family: var(--rf-sans) !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+    color: var(--rf-ink);
+    -webkit-font-smoothing: antialiased;
+}
+html { background: #f7f6f2; }
+
+.page__content p,
+.page__content li,
+.page__content td,
+.profile-hero__intro {
+    font-family: var(--rf-sans) !important;
+    letter-spacing: 0;
+}
+.page__content p { font-size: 1rem !important; }
+.page__content li { font-size: 0.95rem !important; }
+
+/* Section headings: serif, no emoji, thin rule */
+.page__content h1 {
+    font-family: var(--rf-serif) !important;
+    font-weight: 600 !important;
+    font-size: 1.65rem !important;
+    letter-spacing: -0.01em;
+    text-transform: none !important;
+    color: var(--rf-ink) !important;
+    border-bottom: 1px solid var(--rf-line) !important;
+    padding-bottom: 0.4rem !important;
+    margin-top: 2.6rem !important;
+}
+.page__content h2,
+.page__content h3 {
+    font-family: var(--rf-serif) !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+}
+
+.profile-hero__name {
+    font-family: var(--rf-serif) !important;
+    font-size: 2.1rem !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.015em;
+}
+.profile-hero__intro { font-size: 0.98rem !important; line-height: 1.7 !important; }
+
+/* Paper titles a touch stronger */
+papertitle {
+    font-family: var(--rf-sans) !important;
+    font-weight: 600 !important;
+    font-size: 1.02rem !important;
+}
+
+/* Keep monospace only for small metadata */
+.tag, .research-tags .tag, .grant-badge, .news-expand-btn,
+.page__content li > em:first-child, .page__content abbr {
+    font-family: var(--rf-mono) !important;
+}
+
+/* ---- Research themes ---------------------------------------------------- */
+.rf-themes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 1.6rem 0 1.2rem;
+}
+.rf-theme {
+    background: var(--rf-panel);
+    border: 1px solid var(--rf-line);
+    border-left: 3px solid var(--rf-accent);
+    border-radius: 4px;
+    padding: 14px 16px 12px;
+}
+.rf-theme__title {
+    font-family: var(--rf-serif);
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 0 0 4px;
+    color: var(--rf-ink);
+}
+.rf-theme__desc {
+    font-size: 0.9rem !important;
+    color: var(--rf-muted);
+    margin: 0 0 8px !important;
+    line-height: 1.55 !important;
+}
+.rf-theme__refs {
+    font-family: var(--rf-mono);
+    font-size: 0.74rem;
+    color: var(--rf-accent);
+    line-height: 1.5;
+}
+@media (max-width: 700px) {
+    .rf-themes { grid-template-columns: 1fr; }
+}
+
+/* ---- Prospective students ---------------------------------------------- */
+.rf-join {
+    background: #eef6f2;
+    border: 1px solid #cfe5db;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin: 1.2rem 0 1.4rem;
+}
+.rf-join__label {
+    font-family: var(--rf-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--rf-accent);
+    margin-bottom: 4px;
+}
+.rf-join p { margin: 0 !important; font-size: 0.95rem !important; }
+
+/* ---- Dark mode ---------------------------------------------------------- */
+html.dark-mode body { background: #0f1311 !important; color: #e4e7e3; }
+html.dark-mode .page__content h1 { color: #eef1ed !important; border-bottom-color: #2a302c !important; }
+html.dark-mode .rf-theme { background: #161b18; border-color: #2a302c; border-left-color: #3fb68f; }
+html.dark-mode .rf-theme__title { color: #eef1ed; }
+html.dark-mode .rf-theme__desc { color: #a6aea8; }
+html.dark-mode .rf-join { background: #13201b; border-color: #24423a; }

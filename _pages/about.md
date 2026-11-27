@@ -20,13 +20,39 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-🔬 My research sits at the frontier of **machine learning** and **computer vision**, driven by a fundamental question: *how can AI reliably recognise and reason about what it has never seen before?* I develop methods in **zero-shot & few-shot learning**, **vision–language models**, **continual learning**, and **generative modelling** — building systems that generalise beyond labelled data and operate robustly in open, ever-changing environments. My work has appeared in top-tier venues including **CVPR**, **ICCV**, **AAAI**, **ACM MM**, **IJCAI**, **NeurIPS**, **PR**, **TMM** and **Nature Portfolio** journals.
+My research sits at the frontier of **machine learning** and **computer vision**, driven by a fundamental question: *how can AI reliably recognise and reason about what it has never seen before?* I develop methods in **zero-shot & few-shot learning**, **vision–language models**, **continual learning**, and **generative modelling** — building systems that generalise beyond labelled data and operate robustly in open, ever-changing environments. My work has appeared in top-tier venues including **CVPR**, **ICCV**, **AAAI**, **ACM MM**, **IJCAI**, **NeurIPS**, **PR**, **TMM** and **Nature Portfolio** journals.
 
-🌾 I lead interdisciplinary AI projects tackling real-world problems, particularly in **AI for Agriculture** — large-scale crop disease recognition, plant phenotyping, and precision farming tools to help safeguard global food security where label scarcity demands the generalisable models I specialise in. Together, these projects have attracted over **$900K** in competitive funding from **GRDC**, **Department of Education**, **CSIRO**, and the **Queensland Government**.
+I lead interdisciplinary AI projects tackling real-world problems, particularly in **AI for Agriculture** — large-scale crop disease recognition, plant phenotyping, and precision farming tools to help safeguard global food security where label scarcity demands the generalisable models I specialise in. Together, these projects have attracted over **$900K** in competitive funding from **GRDC**, **Department of Education**, **CSIRO**, and the **Queensland Government**.
 
-🏅 My research has been recognised with the **Best Student Paper Award at ACM MM 2023**, **Best Student Paper Award at PAKDD 2024**, **1st Place at the CVPPA@ECCV 2024 Challenge**, and the **ECR Research Staff Award at UniSQ 2025**, among others.
+My research has been recognised with the **Best Student Paper Award at ACM MM 2023**, **Best Student Paper Award at PAKDD 2024**, **1st Place at the CVPPA@ECCV 2024 Challenge**, and the **ECR Research Staff Award at UniSQ 2025**, among others.
 
-🚀 I am actively looking for motivated **Ph.D. students**, **Master's students**, **Research Assistants**, and **Visiting Scholars** who are passionate about computer vision and applied AI. If you are excited about building AI that generalises — and making it count in the real world — I'd love to hear from you!
+<div class="rf-themes">
+  <div class="rf-theme">
+    <div class="rf-theme__title">Zero-shot &amp; few-shot recognition</div>
+    <p class="rf-theme__desc">Recognising and reasoning about concepts never seen in training, from semantic attributes and language.</p>
+    <div class="rf-theme__refs">SVIP · ICCV 2025 &nbsp;|&nbsp; GSMFlow · TMM 2022 &nbsp;|&nbsp; SDGZSL · ICCV 2021</div>
+  </div>
+  <div class="rf-theme">
+    <div class="rf-theme__title">Vision–language models &amp; efficient MLLMs</div>
+    <p class="rf-theme__desc">Adapting VLMs with few labels, and making multimodal LLMs faster through token pruning and reduction.</p>
+    <div class="rf-theme__refs">ECCV 2026 ×2 &nbsp;|&nbsp; CVPR 2026 Findings &nbsp;|&nbsp; Pattern Recognition 2025</div>
+  </div>
+  <div class="rf-theme">
+    <div class="rf-theme__title">Continual &amp; open-world learning</div>
+    <p class="rf-theme__desc">Models that keep learning as tasks, domains and classes change, without forgetting or source data.</p>
+    <div class="rf-theme__refs">ACM MM 2026 &nbsp;|&nbsp; IJCAI 2025 &nbsp;|&nbsp; SIGIR 2025 &nbsp;|&nbsp; AAAI 2025</div>
+  </div>
+  <div class="rf-theme">
+    <div class="rf-theme__title">AI for agriculture</div>
+    <p class="rf-theme__desc">Crop disease recognition, plant phenotyping and large in-the-wild datasets for label-scarce field conditions.</p>
+    <div class="rf-theme__refs">PlantSeg · Scientific Data &nbsp;|&nbsp; GWFSS · Plant Phenomics &nbsp;|&nbsp; CVPPA@ECCV 1st</div>
+  </div>
+</div>
+
+<div class="rf-join">
+  <div class="rf-join__label">Prospective students</div>
+  <p>I am recruiting <strong>Ph.D. students</strong>, <strong>Master's students</strong>, <strong>Research Assistants</strong> and <strong>Visiting Scholars</strong> in computer vision and applied AI. Please email me with your CV and a short note on which of the directions above interests you.</p>
+</div>
 
 <div class="research-tags">
   <span class="tag">Zero-Shot Learning</span>
@@ -41,7 +67,7 @@ redirect_from:
 </div>
 
 <span class='anchor' id='news'></span>
-# 🔥 News
+# News
 
 - *2026.09*: &nbsp; Our paper [StomataSeg: Semi-Supervised Instance Segmentation for Sorghum Stomatal Components](https://arxiv.org/pdf/2602.00703) has been accepted for publication in Computers and Electronics in Agriculture.
 
@@ -61,7 +87,7 @@ redirect_from:
 
 - *2026.02*: &nbsp; One RUIC program project ($100,000) has been granted by the Queensland Government and CSIRO.
 
-- *2026.02*: &nbsp; One AEA Ignite Project ($549,886) has been granted by the Department of Education.
+- *2026.02*: &nbsp; One AEA Ignite Project ($474,886 grant; $549,886 total incl. $75,000 industry cash contribution) has been granted by the Department of Education.
 
 - *2026.02*: &nbsp; One [GRDC grant ($250,000)](https://grdc.com.au/grdc-investments/investments/investment?code=USQ2605-002BGX) on Exploring Data Efficient Machine Learning for Australian Grains Disease Recognition has been awarded.
 
@@ -116,7 +142,7 @@ redirect_from:
 <div class="tab-panel" id="tab-publications" role="tabpanel" markdown="1">
 
 <span class='anchor' id='publications'></span>
-# 📚 Publications
+# Publications
 
 
 <h3>2026</h3> 
@@ -975,7 +1001,7 @@ redirect_from:
 <div class="tab-panel" id="tab-grants" role="tabpanel" markdown="1">
 
 <span class='anchor' id='grants'></span>
-# 💰 Research Grants
+# Research Grants
 
 <div class="grant-card" markdown="1">
 <div class="grant-header">
@@ -992,6 +1018,7 @@ redirect_from:
 | **Period** | 2026 |
 | **Role** | Co-Investigator |
 | **Team** | Dr Taotao Cai (Lead), Professor Yan Li, **Dr Zhi Chen**, Dr Wencheng Yang |
+| **Total Project Value** | $549,886 (incl. $75,000 industry cash contribution) |
 
 Develop a "Construction-AI" system that understands the unique language, regulations, and rules of Australian building sites. The system will help small businesses in the construction sector reduce administrative burdens and improve workplace safety by instantly reviewing documents — such as contracts, safety plans, and compliance forms — for regulatory gaps and potential risks. By automating document compliance review with domain-specific AI, the project aims to reduce manual checking time and lower the risk of on-site accidents linked to overlooked requirements.
 
@@ -1044,7 +1071,7 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 ---
 
 <span class='anchor' id='awards'></span>
-# 🏆 Awards & Honors
+# Awards & Honors
 
 - 🏅 **ECR Research Staff Award**, School of MPC, UniSQ (2025) — Acknowledging outstanding research achievements and potential as an early career researcher.
 - 🥇 **1st Place**, CVPPA@ECCV2024 Challenge — Shape Completion and Reconstruction of Sweet Peppers, European Conference on Computer Vision (ECCV) (2024)
@@ -1060,7 +1087,7 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 <div class="tab-panel" id="tab-teaching" role="tabpanel" markdown="1">
 
 <span class='anchor' id='teachings'></span>
-# 🧑🏻‍🏫 Teaching
+# Teaching
 
 **Interactive classroom demo:** [Shapley lab]({{ '/shapley/' | relative_url }}) — Explore how feature contributions change with inclusion order, and calculate Shapley values with two or three features.
 
@@ -1079,7 +1106,7 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 | **DATA7002** Responsible Data Science | UQ | 2023 T2 | Co-Instructor | 4.21 |
 
 <span class='anchor' id='services'></span>
-# 👔 Services
+# Services
 
 ##  Conference Service
 
