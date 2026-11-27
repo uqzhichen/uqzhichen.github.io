@@ -89,6 +89,10 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 
 - *2026.02*: &nbsp; One AEA Ignite Project ($474,886 grant; $549,886 total incl. $75,000 industry cash contribution) has been granted by the Department of Education.
 
+<details>
+<summary class="news-expand-btn" data-closed-label="Show all news (20 more) ▼" data-open-label="Hide all news ▲">Show all news (20 more) ▼</summary>
+<div markdown="1">
+
 - *2026.02*: &nbsp; One [GRDC grant ($250,000)](https://grdc.com.au/grdc-investments/investments/investment?code=USQ2605-002BGX) on Exploring Data Efficient Machine Learning for Australian Grains Disease Recognition has been awarded.
 
 - *2025.12*：&nbsp; Our dataset paper [PlantSeg](https://www.nature.com/articles/s41597-025-06513-4) has been accepted to Scientific Data (Nature Portfolio, JCR Q1, IF: 8.7).
@@ -96,10 +100,6 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 - *2025.12*: &nbsp; I gave a talk on AI for Agriculture in the AI4Impact Research Symposium, hosted by UniSQ Business School and SRMIST India.
 
 - *2025.12*: &nbsp; I gave a tutorial on zero-shot learning in [DICTA2025](https://dicta2025.dictaconference.org/workshop_tutorial.html).
-
-<details>
-<summary class="news-expand-btn" data-closed-label="Show all news (16 more) ▼" data-open-label="Hide all news ▲">Show all news (16 more) ▼</summary>
-<div markdown="1">
 
 - *2025.11*: &nbsp; Our paper on Diffusion Quantization has been accepted to AAAI 2026, paper coming soon. 
 
