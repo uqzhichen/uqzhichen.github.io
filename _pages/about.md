@@ -22,9 +22,9 @@ redirect_from:
 
 My research sits at the frontier of **machine learning** and **computer vision**, driven by a fundamental question: *how can AI reliably recognise and reason about what it has never seen before?* I develop methods in **zero-shot & few-shot learning**, **vision–language models**, **continual learning**, and **generative modelling** — building systems that generalise beyond labelled data and operate robustly in open, ever-changing environments. My work has appeared in top-tier venues including **CVPR**, **ICCV**, **AAAI**, **ACM MM**, **IJCAI**, **NeurIPS**, **PR**, **TMM** and **Nature Portfolio** journals.
 
-I lead interdisciplinary AI projects tackling real-world problems, particularly in **AI for Agriculture** — large-scale crop disease recognition, plant phenotyping, and precision farming tools to help safeguard global food security where label scarcity demands the generalisable models I specialise in. Together, these projects have attracted over **$900K** in competitive funding from **GRDC**, **Department of Education**, **CSIRO**, and the **Queensland Government**.
+I lead interdisciplinary AI projects tackling real-world problems, particularly in **AI for Agriculture** — large-scale crop disease recognition, plant phenotyping, and precision farming tools to help safeguard global food security where label scarcity demands the generalisable models I specialise in. Together, these projects have attracted over **$1.4M** in competitive funding from the **Australian Research Council (ARC)**, **GRDC**, **Department of Education**, **CSIRO**, and the **Queensland Government**.
 
-My research has been recognised with the **Best Student Paper Award at ACM MM 2023**, **Best Student Paper Award at PAKDD 2024**, **1st Place at the CVPPA@ECCV 2024 Challenge**, and the **ECR Research Staff Award at UniSQ 2025**, among others.
+My research has been recognised with an **ARC Discovery Early Career Researcher Award (DECRA)**, the **Best Student Paper Award at ACM MM 2023**, **Best Student Paper Award at PAKDD 2024**, **1st Place at the CVPPA@ECCV 2024 Challenge**, and the **ECR Research Staff Award at UniSQ 2025**, among others.
 
 <div class="rf-themes">
   <div class="rf-theme">
@@ -69,6 +69,8 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 <span class='anchor' id='news'></span>
 # News
 
+- *2026.12*: &nbsp; I have been awarded an **ARC Discovery Early Career Researcher Award (DECRA, DE27)** ($539,049) for my project *Automated Model Elasticity in Ever-Changing Environments*.
+
 - *2026.09*: &nbsp; Our paper [StomataSeg: Semi-Supervised Instance Segmentation for Sorghum Stomatal Components](https://arxiv.org/pdf/2602.00703) has been accepted for publication in Computers and Electronics in Agriculture.
 
 - *2026.08*: &nbsp; I was interviewed by ABC Southern Queensland about the Western Downs Digital Park data centre and regional digital infrastructure.
@@ -87,11 +89,12 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 
 - *2026.02*: &nbsp; One RUIC program project ($100,000) has been granted by the Queensland Government and CSIRO.
 
-- *2026.02*: &nbsp; One AEA Ignite Project ($474,886 grant; $549,886 total incl. $75,000 industry cash contribution) has been granted by the Department of Education.
 
 <details>
-<summary class="news-expand-btn" data-closed-label="Show all news (20 more) ▼" data-open-label="Hide all news ▲">Show all news (20 more) ▼</summary>
+<summary class="news-expand-btn" data-closed-label="Show all news (21 more) ▼" data-open-label="Hide all news ▲">Show all news (21 more) ▼</summary>
 <div markdown="1">
+
+- *2026.02*: &nbsp; One AEA Ignite Project ($474,886 grant; $549,886 total incl. $75,000 industry cash contribution) has been granted by the Department of Education.
 
 - *2026.02*: &nbsp; One [GRDC grant ($250,000)](https://grdc.com.au/grdc-investments/investments/investment?code=USQ2605-002BGX) on Exploring Data Efficient Machine Learning for Australian Grains Disease Recognition has been awarded.
 
@@ -869,6 +872,27 @@ My research has been recognised with the **Best Student Paper Award at ACM MM 20
 
 <div class="grant-card" markdown="1">
 <div class="grant-header">
+<span class="grant-amount">$539,049</span>
+<span class="grant-badge">ARC DECRA</span>
+</div>
+
+### Automated Model Elasticity in Ever-Changing Environments
+
+| | |
+|---|---|
+| **Funding Agency** | Australian Research Council (ARC) |
+| **Program** | Discovery Early Career Researcher Award (DECRA), DE27 |
+| **Role** | Lead Investigator |
+| **Administering Organisation** | University of Southern Queensland |
+
+AI models deployed in the real world face shifting data, new cases and changing trends, yet they are usually updated with a one-size-fits-all approach: they either change too much and lose past skills, or change too little and fall behind. This project builds an automated updating controller that decides when to update, where to update and how much to update, using simple signals from live data. Outcomes include practical model-updating methods, demonstrated in disease monitoring for agriculture and healthcare, supporting earlier detection, more consistent decisions and lower maintenance costs.
+
+</div>
+
+---
+
+<div class="grant-card" markdown="1">
+<div class="grant-header">
 <span class="grant-amount">$474,886</span>
 <span class="grant-badge">AEA Ignite Project</span>
 </div>
@@ -937,6 +961,7 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 <span class='anchor' id='awards'></span>
 # Awards & Honors
 
+- 🏅 **ARC Discovery Early Career Researcher Award (DECRA)**, Australian Research Council (2026) — DE27, *Automated Model Elasticity in Ever-Changing Environments*
 - 🏅 **ECR Research Staff Award**, School of MPC, UniSQ (2025) — Acknowledging outstanding research achievements and potential as an early career researcher.
 - 🥇 **1st Place**, CVPPA@ECCV2024 Challenge — Shape Completion and Reconstruction of Sweet Peppers, European Conference on Computer Vision (ECCV) (2024)
 - 🏅 **Outstanding Reviewer**, ACM International Conference on Multimedia (ACM MM) (2024)
