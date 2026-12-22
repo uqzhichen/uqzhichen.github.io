@@ -69,6 +69,8 @@ My research has been recognised with an **ARC Discovery Early Career Researcher 
 <span class='anchor' id='news'></span>
 # News
 
+- *2026.12*: &nbsp; Our survey [Human-Centric Intelligence in the Era of Foundation Models: A Survey](https://arxiv.org/pdf/2608.18184) has been accepted to Transactions on Machine Learning Research (TMLR).
+
 - *2026.12*: &nbsp; I have been awarded an **ARC Discovery Early Career Researcher Award (DECRA, DE27)** ($539,049) for my project *Automated Model Elasticity in Ever-Changing Environments*.
 
 - *2026.09*: &nbsp; Our paper [StomataSeg: Semi-Supervised Instance Segmentation for Sorghum Stomatal Components](https://arxiv.org/pdf/2602.00703) has been accepted for publication in Computers and Electronics in Agriculture.
@@ -87,12 +89,13 @@ My research has been recognised with an **ARC Discovery Early Career Researcher 
 
 - *2026.03*: &nbsp; One paper has been accepted to CVPR 2026.
 
-- *2026.02*: &nbsp; One RUIC program project ($100,000) has been granted by the Queensland Government and CSIRO.
 
 
 <details>
-<summary class="news-expand-btn" data-closed-label="Show all news (21 more) ▼" data-open-label="Hide all news ▲">Show all news (21 more) ▼</summary>
+<summary class="news-expand-btn" data-closed-label="Show all news (22 more) ▼" data-open-label="Hide all news ▲">Show all news (22 more) ▼</summary>
 <div markdown="1">
+
+- *2026.02*: &nbsp; One RUIC program project ($100,000) has been granted by the Queensland Government and CSIRO.
 
 - *2026.02*: &nbsp; One AEA Ignite Project ($474,886 grant; $549,886 total incl. $75,000 industry cash contribution) has been granted by the Department of Education.
 
@@ -153,6 +156,21 @@ My research has been recognised with an **ARC Discovery Early Career Researcher 
 <h3>2026</h3> 
 <table style="width:100%;border:0px;border-spacing:10px 15px;border-collapse:separate;margin-right:auto;margin-left:auto;">
   <tbody>
+    <tr>
+     <td style="width:75%;vertical-align: middle;">
+     <a href="https://arxiv.org/pdf/2608.18184">
+     <papertitle>Human-Centric Intelligence in the Era of Foundation Models: A Survey</papertitle>
+     </a>
+     <br>
+     Yang Chen, Tianqi Wang, Xiaorui Jiang, Yilei Man, Yihua Shao, Mengyuan Liu, <strong>Zhi Chen</strong>, Xiaofeng Cao, Qibin Zhao, Chi Harold Liu, Albert Y. Zomaya, Nicu Sebe, Jingren Zhou, Dacheng Tao, Song Guo, Jingcai Guo
+     <br>
+     <em>Transactions on Machine Learning Research (TMLR) 2026</em><br>
+     <div><abbr style="background-color:#64748b"><strong>Survey</strong></abbr></div>
+     <a href="https://arxiv.org/pdf/2608.18184">arXiv</a> / <a href="https://openreview.net/forum?id=JtXXgOONCX">OpenReview</a>
+     &nbsp;<button class="bibtex-btn" onclick="copyBibtex(this)">BibTeX</button>
+     <p></p>
+     </td>
+    </tr>
     <tr>
      <td style="width:75%;vertical-align: middle;">
      <a href="https://arxiv.org/pdf/2602.18811">
