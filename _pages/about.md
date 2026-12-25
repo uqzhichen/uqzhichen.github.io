@@ -69,6 +69,8 @@ My research has been recognised with an **ARC Discovery Early Career Researcher 
 <span class='anchor' id='news'></span>
 # News
 
+- *2026.12*: &nbsp; I will serve as **Proceedings Chair** of the International Conference on Advanced Data Mining and Applications (**ADMA 2027**).
+
 - *2026.12*: &nbsp; Our survey [Human-Centric Intelligence in the Era of Foundation Models: A Survey](https://arxiv.org/pdf/2608.18184) has been accepted to Transactions on Machine Learning Research (TMLR).
 
 - *2026.12*: &nbsp; I have been awarded an **ARC Discovery Early Career Researcher Award (DECRA, DE27)** ($539,049) for my project *Automated Model Elasticity in Ever-Changing Environments*.
@@ -87,13 +89,14 @@ My research has been recognised with an **ARC Discovery Early Career Researcher 
 
 - *2026.06*: &nbsp; Three papers have been accepted to ECCV 2026.
 
-- *2026.03*: &nbsp; One paper has been accepted to CVPR 2026.
 
 
 
 <details>
-<summary class="news-expand-btn" data-closed-label="Show all news (22 more) ▼" data-open-label="Hide all news ▲">Show all news (22 more) ▼</summary>
+<summary class="news-expand-btn" data-closed-label="Show all news (23 more) ▼" data-open-label="Hide all news ▲">Show all news (23 more) ▼</summary>
 <div markdown="1">
+
+- *2026.03*: &nbsp; One paper has been accepted to CVPR 2026.
 
 - *2026.02*: &nbsp; One RUIC program project ($100,000) has been granted by the Queensland Government and CSIRO.
 
@@ -1014,6 +1017,9 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 
 <span class='anchor' id='services'></span>
 # Services
+
+##  Conference Organisation
+- Proceedings Chair, International Conference on Advanced Data Mining and Applications (ADMA) 2027 <br>
 
 ##  Conference Service
 
