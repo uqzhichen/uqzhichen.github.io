@@ -1026,35 +1026,16 @@ Develop and deploy deep learning models for automated detection, segmentation, a
 - Proceedings Chair, International Conference on Advanced Data Mining and Applications (ADMA) 2027 <br>
 - Program Coordinator, Australasian Database Conference (ADC) 2026 <br>
 
-##  Conference Service
-
-- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022-present <br>
-- IEEE/CVF International Conference on Computer Vision (ICCV) 2023-present <br>
-- European Conference on Computer Vision (ECCV) 2022-present <br>
-- ACM International Conference on Multimedia (MM) 2021-present (Outstanding Reviewer @ 2024) <br>
-- AAAI Conf. on Artificial Intelligence (AAAI) 2022-present <br>
-- Conference on Neural Information Processing Systems (NeurIPS) 2025-present <br>
-- IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2023-present <br>
-
-##  Community & Outreach Service
-- Media interview, ABC Southern Queensland, on the Western Downs Digital Park data centre (2026) <br>
-- Judge, 2026 Premier's Coding Challenge, Queensland Government Department of Education <br>
-
 ##  Journal Editorship
 - Associate Editor, Complex & Intelligent Systems <br>
 - Associate Editor, Edge Intelligence and Systems <br>
 
-##  Journal Reviewer Service
-- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2024-present <br>
-- International Journal of Computer Vision (IJCV) 2024-present <br>
-- IEEE Transactions on Multimedia (TMM) 2022-present <br>
-- IEEE Transactions on Image Processing (TIP) 2023-present <br>
-- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) 2023-present <br>
-- IEEE Transactions on Neural Networks and Learning Systems (TNNLS) 2024-present <br>
-- Neural Networks 2024-present <br>
-- Pattern Recognition (PR) 2025-present <br>
-- Expert Systems with Applications (ESWA) 2025-present <br>
-- IEEE Transactions on Cognitive and Developmental Systems (TCDS) 2025-present <br>
-- ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM) 2025-present <br>
+##  Reviewer Service
+- **Conferences:** CVPR, ICCV, ECCV, NeurIPS, AAAI, ACM MM (Outstanding Reviewer 2024), ICASSP <br>
+- **Journals:** IEEE TPAMI, IJCV, IEEE TIP, IEEE TMM, IEEE TNNLS, IEEE TCSVT, IEEE TCDS, ACM TOMM, Pattern Recognition, Neural Networks, Expert Systems with Applications <br>
+
+##  Community & Outreach Service
+- Media interview, ABC Southern Queensland, on the Western Downs Digital Park data centre (2026) <br>
+- Judge, 2026 Premier's Coding Challenge, Queensland Government Department of Education <br>
 
 </div><!-- /tab-teaching -->
